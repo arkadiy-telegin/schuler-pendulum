@@ -3,6 +3,8 @@
 **Why a pendulum tuned to 84.4 minutes cannot tell that its vehicle is accelerating — and why that
 one fact makes inertial navigation possible.**
 
+### → [Open the simulation](https://arkadiy-telegin.github.io/schuler-pendulum/)
+
 Six interactive modules that build the idea from first principles. Everything is simulated live
 from the equations of motion, not illustrated.
 
@@ -98,7 +100,13 @@ npm install
 npm run dev        # http://localhost:5173
 ```
 
-Each module is directly linkable: `#lab`, `#centre`, `#null`, `#ins`, `#84`, `#math`.
+Each module is directly linkable, on the live site too:
+[`#lab`](https://arkadiy-telegin.github.io/schuler-pendulum/#lab) ·
+[`#centre`](https://arkadiy-telegin.github.io/schuler-pendulum/#centre) ·
+[`#null`](https://arkadiy-telegin.github.io/schuler-pendulum/#null) ·
+[`#ins`](https://arkadiy-telegin.github.io/schuler-pendulum/#ins) ·
+[`#84`](https://arkadiy-telegin.github.io/schuler-pendulum/#84) ·
+[`#math`](https://arkadiy-telegin.github.io/schuler-pendulum/#math)
 
 | Script | What it does |
 |---|---|
@@ -108,6 +116,10 @@ Each module is directly linkable: `#lab`, `#centre`, `#null`, `#ins`, `#84`, `#m
 | `npm run lint` | oxlint |
 | `npm run build` | production bundle |
 | `npm run screenshots` | regenerates the images above (needs the dev server running) |
+
+Every push to `main` runs lint, the physics tests and the build, then publishes to GitHub Pages.
+The deploy sets `BASE_PATH=/schuler-pendulum/`; everywhere else the app builds for the root, so
+dropping it on Vercel, Netlify or Cloudflare Pages needs no configuration at all.
 
 ## The model
 
